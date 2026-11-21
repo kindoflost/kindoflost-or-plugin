@@ -1,0 +1,53 @@
+{
+  "name": "kindoflost-optimization",
+  "displayName": "Kind of Lost Optimization Tools",
+  "version": "1.0.0",
+  "description": "Operations research for everyday problems: delivery routes, 24/7 staff rosters, balanced groups, Roth tax planning and DFS lineups, solved by real optimization engines, plus skills for choosing the right tool and formulating your own models.",
+  "author": {
+    "name": "Kind of Lost",
+    "email": "mario@kindoflost.com",
+    "url": "https://kindoflost.com"
+  },
+  "homepage": "https://kindoflost.com",
+  "repository": "https://github.com/kindoflost/kindoflost-or-plugin",
+  "license": "MIT",
+  "keywords": [
+    "optimization",
+    "operations-research",
+    "vehicle-routing",
+    "scheduling",
+    "rostering",
+    "milp",
+    "or-tools",
+    "roth-conversion",
+    "dfs"
+  ],
+  "privacyPolicyUrl": "https://routing.kindoflost.com/privacy",
+  "mcpServers": {
+    "fleet-route-optimizer": {
+      "type": "http",
+      "url": "https://routing.kindoflost.com/mcp"
+    },
+    "shift-scheduler": {
+      "type": "http",
+      "url": "https://staff-scheduling.kindoflost.com/mcp"
+    },
+    "balanced-group-maker": {
+      "type": "http",
+      "url": "https://group-maker.kindoflost.com/mcp"
+    },
+    "roth-conversion-calculator": {
+      "type": "http",
+      "url": "https://roth-conversion-calculator.kindoflost.com/mcp"
+    },
+    "roth-vs-traditional-optimizer": {
+      "type": "http",
+      "url": "https://roth-vs-traditional-calculator.kindoflost.com/mcp"
+    },
+    "dfs-lineup-optimizer": {
+      "type": "http",
+      "url": "https://nhl-lineup-optimizer.kindoflost.com/mcp"
+    }
+  },
+  "documentationUrl": "https://routing.kindoflost.com/mcp-server"
+}

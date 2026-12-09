@@ -1,4 +1,4 @@
-# Kind of Lost Optimization Tools
+# KOL Optimization Tools
 
 Operations research for everyday problems, inside Claude. This plugin connects six free, hosted optimization engines and adds five skills that help Claude recognize an optimization problem, pick the right engine, collect the right data and explain the answer.
 

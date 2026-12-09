@@ -1,7 +1,7 @@
 {
   "name": "kindoflost-optimization",
-  "displayName": "Kind of Lost Optimization Tools",
-  "version": "1.0.0",
+  "displayName": "KOL Optimization Tools",
+  "version": "1.0.1",
   "description": "Operations research for everyday problems: delivery routes, 24/7 staff rosters, balanced groups, Roth tax planning and DFS lineups, solved by real optimization engines, plus skills for choosing the right tool and formulating your own models.",
   "author": {
     "name": "Kind of Lost",
